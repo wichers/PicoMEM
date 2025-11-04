@@ -18,14 +18,14 @@ This project aims to provide a clear, accurate, and freely available schematic f
 
 ### 🗃️ Repository Contents
 
-* **`PicoMEM_v1.14_Schematic.pdf`:** The main PDF file containing the full, reverse-engineered circuit diagram.
-* **`BOM.csv` (or similar):** A preliminary or confirmed **Bill of Materials** for the board components (if available).
+* **`[PicoMEM_v1.14_Schematic.pdf :](PicoMEM_v1.14_Schematic.pdf)`** The main PDF file containing the full, reverse-engineered circuit diagram.
+* **`[BOM.csv :](BOM.csv)`** A preliminary or confirmed **Bill of Materials** for the board components.
 
 ---
 
 ### ⚠️ Disclaimer
 
-This schematic was created via **reverse engineering** the physical PicoMEM v1.14 board. While every effort has been made to ensure accuracy, there may be **minor discrepancies** compared to the original, proprietary design files.
+This schematic was created via **reverse engineering** by looking at pictures from a PicoMEM v1.14 board. While every effort has been made to ensure accuracy, there may be **minor discrepancies** compared to the original.
 
 **Use this information at your own risk.** The original designers/manufacturers of the PicoMEM board are not affiliated with this project.
 
