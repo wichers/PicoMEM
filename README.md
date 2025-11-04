@@ -18,8 +18,8 @@ This project aims to provide a clear, accurate, and freely available schematic f
 
 ### 🗃️ Repository Contents
 
-* **[`PicoMEM_v1.14_Schematic.pdf` :](PicoMEM_v1.14_Schematic.pdf)** The main PDF file containing the full, reverse-engineered circuit diagram.
-* **[`BOM.csv` :](BOM.csv)** A preliminary or confirmed **Bill of Materials** for the board components.
+* **[`PicoMEM_v1.14_Schematic.pdf`](PicoMEM_v1.14_Schematic.pdf) :** The main PDF file containing the full, reverse-engineered circuit diagram.
+* **[`BOM.csv`](BOM.csv) :** A preliminary or confirmed **Bill of Materials** for the board components.
 
 ---
 
